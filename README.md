@@ -52,7 +52,7 @@ The project follows a layered architecture.
 
 **Architecture Flow:**
 
-        USER / ADMIN
+       USER / ADMIN
              |
              v
         JSP PAGES
@@ -71,7 +71,6 @@ The project follows a layered architecture.
              |
              v
        MYSQL DATABASE
-
 ### Layers
 
 - **View Layer:** JSP pages display the user interface.
@@ -213,7 +212,7 @@ This table stores attendance information.
 
 ## 12. Demo Login Credentials
 
-**Email:** `admin\@portal.com
+**Email:** `admi`n\@portal.com
 
 **Password:** Admin\@123
 
