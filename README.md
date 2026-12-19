@@ -270,7 +270,6 @@ The project uses Java, JSP, Servlets, JDBC, and MySQL to manage attendance recor
 - MySQL Connector/J Documentation
 
 ## 18. Project Credits
-
 **Developed By:** Boya Mounika
 **Roll Number:** CGH3753
 **Batch Number:** JFS-058
