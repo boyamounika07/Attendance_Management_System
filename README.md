@@ -213,7 +213,7 @@ This table stores attendance information.
 
 ## 12. Demo Login Credentials
 
-**Email:** `admi`n\@portal.com
+**Email:** `admin\@portal.com
 
 **Password:** Admin\@123
 
