@@ -52,7 +52,7 @@ The project follows a layered architecture.
 
 **Architecture Flow:**
 
-      USER / ADMIN
+        USER / ADMIN
              |
              v
         JSP PAGES
@@ -213,7 +213,7 @@ This table stores attendance information.
 
 ## 12. Demo Login Credentials
 
-**Email:** admin@portal.com
+**Email:** `admi`n\@portal.com
 
 **Password:** Admin\@123
 
